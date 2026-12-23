@@ -50,3 +50,6 @@ streamlit
 
 tqdm
 requests
+
+langchain_huggingface
+sentence-transformers
